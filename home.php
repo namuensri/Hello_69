@@ -31,4 +31,4 @@
 			</td>
 		</tr>
 	</table>
-<body>
+</body>
